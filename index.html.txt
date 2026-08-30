@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모바일 청첩장 준비 중</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f7f4ef; /* 이미지 수채화 느낌과 어울리는 아이보리 배경 */
+        }
+        .container {
+            width: 100%;
+            max-width: 480px; /* 스마트폰 화면 비율에 최적화 */
+            padding: 16px;
+            box-sizing: border-box;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px; /* 모서리를 부드럽게 둥글게 */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* 은은한 그림자 */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 이미지 파일명과 동일하게 입력하세요 -->
+        <img src="ready.jpg" alt="모바일 청첩장 준비 중">
+    </div>
+</body>
+</html>
